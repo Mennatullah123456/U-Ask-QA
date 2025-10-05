@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>U-Ask Demo Chatbot</title>
+<link rel="stylesheet" href="styles.css"/></head>
+<body>
+  <main class="container">
+    <h1>U-Ask — Demo Chatbot</h1>
+    <div id="chat">
+      <div id="messages" class="messages" aria-live="polite"></div>
+      <div class="controls">
+        <select id="lang-select"><option value="auto">Auto-detect</option><option value="en">English</option><option value="ar">Arabic</option></select>
+      </div>
+      <form id="chat-form" onsubmit="return false;">
+        <input id="chat-input" placeholder="Type a message (Arabic or English)"/>
+        <button id="send-btn" type="button">Send</button>
+      </form>
+    </div>
+    <footer>Demo chatbot — Reported by: Mennatullah</footer>
+  </main>
+<script src="bot.js"></script>
+</body>
+</html>
